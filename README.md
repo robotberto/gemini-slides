@@ -4,7 +4,7 @@ Transform simple text outlines into professional Google Slides presentations usi
 
 > **⚡ Quick Start**: Get your [Gemini API key](https://aistudio.google.com/app/apikey) → Install script in Google Slides → Generate slides from text → Done!
 
-Demo here: https://youtu.be/ZB7bu3CX1N8
+Demo here: https://www.youtube.com/watch?v=WqhqMvjnh-U 
 
 ## Table of Contents
 - [What This Does](#what-this-does)
