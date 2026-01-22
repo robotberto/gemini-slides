@@ -72,13 +72,13 @@ Before you start, make sure you have:
 
 ### Step 3: Copy the Script Files
 
-You need to add 8 files from this repository to your Apps Script project. For each file:
+You need to add 3 files from this repository to your Apps Script project. For each file:
 
-**For .gs files (Code.gs, Config.gs, etc.):**
+**For Code.gs:**
 1. In Apps Script editor, click the **+** icon next to "Files"
 2. Select **Script**
-3. Name it exactly as shown below (including capitalization)
-4. Copy the contents from the corresponding file in this repo and paste it in
+3. Name it `Code.gs`
+4. Copy the contents from `Code.gs` in this repo and paste it in
 
 **For UIDialog.html:**
 1. Click the **+** icon next to "Files"
@@ -95,11 +95,6 @@ You need to add 8 files from this repository to your Apps Script project. For ea
 
 **Files to add (in any order):**
 - `Code.gs` - Main menu and UI handlers
-- `Config.gs` - Configuration settings
-- `GeminiAPI.gs` - Gemini API integration
-- `PromptBuilder.gs` - Prompt construction for AI
-- `SlideGenerator.gs` - Slide creation logic
-- `ThemeAnalyzer.gs` - Theme color/font extraction
 - `UIDialog.html` - User interface dialog
 - `appsscript.json` - Project manifest (follow special instructions above)
 
@@ -244,7 +239,7 @@ Section 2 Heading
 **"Generation failed" or blank slides**
 - Check the Apps Script execution logs: **Extensions → Apps Script → Executions**
 - Look for error messages in red
-- Verify all 8 files have content (especially `appsscript.json`)
+- Verify all 3 files have content (especially `appsscript.json`)
 
 **"Content doesn't match my outline"**
 - Add more detail to your outline
@@ -347,15 +342,6 @@ Found a bug? Want to add a layout? Contributions welcome!
 ## License
 
 MIT License - Free to use, modify, and distribute.
-
-## Credits
-
-Built with:
-- [Google Apps Script](https://developers.google.com/apps-script)
-- [Google Slides API](https://developers.google.com/slides/api)
-- [Google Gemini AI](https://ai.google.dev/) (gemini-3-flash-preview)
-
-Made by developers who were tired of spending hours formatting slides manually.
 
 ---
 
